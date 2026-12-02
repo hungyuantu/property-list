@@ -1,5 +1,5 @@
 name = "Property List"
-grammar = "xml"
+grammar = "property_list"
 path_suffixes = ["plist", "entitlements", "mobileconfig", "xcprivacy"]
 block_comment = ["<!-- ", " -->"]
 brackets = [{ start = "<", end = ">", close = true, newline = false }]

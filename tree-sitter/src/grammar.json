@@ -43,7 +43,7 @@
       "type": "PATTERN",
       "value": "<!DOCTYPE[^>]*>"
     },
-    "_objc": {
+    "_obj": {
       "type": "CHOICE",
       "members": [
         {
@@ -98,7 +98,7 @@
         },
         {
           "type": "SYMBOL",
-          "name": "_objc"
+          "name": "_obj"
         },
         {
           "type": "ALIAS",
@@ -139,7 +139,7 @@
               "type": "REPEAT",
               "content": {
                 "type": "SYMBOL",
-                "name": "_objc"
+                "name": "_obj"
               }
             },
             {
@@ -208,7 +208,7 @@
         },
         {
           "type": "SYMBOL",
-          "name": "_objc"
+          "name": "_obj"
         }
       ]
     },

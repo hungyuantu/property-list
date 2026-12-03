@@ -7,10 +7,12 @@
 (key (text) @property)
 
 (string (text) @string)
-[(data (text)) (date (text))] @string.special
+(data (text) @string.special)
+(date (text) @string.special)
 
 ["true" "false"] @boolean
 
-[(real (text)) (integer (text))] @number
+(real (text) @number)
+(integer (text) @number)
 
 (comment) @comment

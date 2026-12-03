@@ -8,5 +8,5 @@ repository = "https://github.com/hungyuantu/property-list"
 
 [grammars.property_list]
 repository = "https://github.com/hungyuantu/property-list"
-rev = "2845669db899818faca18efc96ef9321d004bc0f"
+rev = "4dbb14db813dd55513d76f1e009d61c8a46ad45f"
 path = "tree-sitter"

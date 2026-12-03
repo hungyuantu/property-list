@@ -1,7 +1,7 @@
 (xmldecl) @preproc
 (doctype) @tag.doctype
 
-; Tags only delimit values, like brackets in JSON, so they take the bracket color.
+; Tags only delimit elements, like brackets in JSON, so they take the bracket color.
 (tag) @punctuation.bracket
 
 (key (text) @property)
